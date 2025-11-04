@@ -48,4 +48,4 @@ Built using a **user-movie rating pivot table** and **Pearson correlation** to c
 
 ---
 ## Author
-- Jai Anand
+- Ujjawal Singh
